@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Typing Speed Test</h1>
+    <p class="subtitle">Teste sua velocidade de digitacao</p>
+
+    <div class="stats">
+      <div class="stat-box">
+        <span class="stat-value" id="timer">60</span>
+        <span class="stat-label">Segundos</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-value" id="wpm">0</span>
+        <span class="stat-label">WPM</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-value" id="accuracy">100</span>
+        <span class="stat-label">% Precisao</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-value" id="errors">0</span>
+        <span class="stat-label">Erros</span>
+      </div>
+    </div>
+
+    <div class="text-display" id="textDisplay"></div>
+
+    <textarea
+      id="inputArea"
+      placeholder="Comece a digitar aqui..."
+      autofocus
+    ></textarea>
+
+    <div class="controls">
+      <button id="restartBtn" class="btn">Reiniciar</button>
+      <select id="difficulty">
+        <option value="easy">HTML / CSS / JS Basico</option>
+        <option value="medium" selected>JS / React / Node</option>
+        <option value="hard">TypeScript / Avancado</option>
+      </select>
+      <select id="timeSelect">
+        <option value="30">30s</option>
+        <option value="60" selected>60s</option>
+        <option value="120">120s</option>
+      </select>
+    </div>
+
+    <div class="explanation" id="explanation">
+      <h3>O que esse codigo faz?</h3>
+      <p id="explanationText"></p>
+    </div>
+
+    <div class="result-modal hidden" id="resultModal">
+      <div class="modal-content">
+        <h2>Resultado Final</h2>
+        <div class="final-stats">
+          <p>Velocidade: <strong id="finalWpm">0</strong> WPM</p>
+          <p>Precisao: <strong id="finalAccuracy">100</strong>%</p>
+          <p>Caracteres: <strong id="finalChars">0</strong></p>
+          <p>Erros: <strong id="finalErrors">0</strong></p>
+        </div>
+        <button id="playAgainBtn" class="btn">Jogar Novamente</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
